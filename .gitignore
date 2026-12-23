@@ -1,3 +1,34 @@
-dist
-node_modules
-.vscode
+# Dependencies and package manager caches
+node_modules/
+.npm/
+.pnpm-store/
+
+# Build output and TypeScript cache
+dist/
+build/
+*.tsbuildinfo
+
+# Local environment variables
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Logs and diagnostic reports
+logs/
+*.log
+report.*.json
+
+# Test coverage and tool caches
+coverage/
+.nyc_output/
+.cache/
+.eslintcache
+.prettier-cache
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
